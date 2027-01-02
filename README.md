@@ -16,12 +16,14 @@ These are unsigned builds. The Mac application is not notarized. The Windows pla
 
 ## Play
 
-- Press H to create a named lobby, pick a game and host on your local network.
-- Press J on another computer to browse. Select the lobby and press Enter to join or W to watch.
+- Click the title screen or press Enter or Xbox A. Choose Solo Practice to reach Robot Select. Press Esc or Xbox B to go back.
+- Drag window edges to resize. F11 or the main menu toggles fullscreen.
+- Choose Create Lobby to name a room, pick a game and host on your local network.
+- Choose Join or Watch on another computer to browse. Select the lobby and press Enter to join or W to watch.
 - Pan with WASD, orbit with right mouse drag, zoom with the wheel and follow robots with Tab.
 - Up to six drivers can play. Historical seasons also have two human-player stations. Spectators use separate connections.
 - If discovery is unavailable, choose the same game and enter the host IPv4 address. Use a trusted local network. Game traffic uses UDP 47724 and discovery uses UDP 47725.
-- Press F1 for strategy analysis, F2 to change games and F3 to design autonomous routes.
+- On Robot Select, press F1 for strategy analysis, F2 to change games and F3 to design autonomous routes.
 
 Public builds use simplified field models. Robot performance and scoring are practice estimates. The player makes an optional public GitHub release check at launch. Offline practice and LAN play do not require GitHub.
 
